@@ -1,0 +1,6 @@
+﻿# Só sobem os backups criptografados e o LEIA-ME
+*
+!.gitignore
+!LEIA-ME.md
+!backups/
+!backups/*.bak.cripto
